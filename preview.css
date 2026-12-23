@@ -2,3 +2,8 @@
 .preview-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
 @media(max-width:600px){.preview-toolbar{flex-wrap:wrap}.preview-toolbar>div:first-child{flex:1 0 100%}.preview-actions{width:100%;gap:8px}.preview-actions button{flex:1;white-space:nowrap}}
 .preview-workspace{min-height:calc(100dvh - var(--preview-toolbar-height,72px) - 38px)}
+
+/* Keep original preview controls; animation replay is an independent tool. */
+.preview-actions{flex-wrap:wrap}
+@media(max-width:600px){.preview-actions #animation-next{flex:1 0 100%}}
+.preview-toolbar{flex-wrap:wrap}.preview-actions{max-width:100%}

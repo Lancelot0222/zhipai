@@ -26,6 +26,10 @@
     "search.mjs",
     "style.css",
     "themes.mjs",
+    "victory-motion.css",
+    "victory-motion.mjs",
+    "victory-paths.mjs",
+    "victory-randomizer.mjs",
     "victory.css",
     "victory.mjs"
   ],
@@ -76,5 +80,6 @@
       "files": 5,
       "bytes": 884048
     }
-  ]
+  ],
+  "approvedLocalURL": "http://127.0.0.1:4199/?v=win-random-4"
 }

@@ -1,6 +1,6 @@
 # Classic Solitaire · 30 Endgames
 
-Playable browser demo with Classic Game, Daily Challenge and 30 fixed endgame challenges. Includes the Christmas and original blue themes, English onboarding, saved browser progress, hint and undo.
+Playable browser demo with Classic Game, Daily Challenge and 30 fixed endgame challenges. Randomly plays one of 10 victory animations after a win, preserving the current card artwork. The external preview keeps New Player Flow, Phone/Duo and Next Animation available together. Includes the Christmas and original blue themes, English onboarding, saved browser progress, hint and undo.
 
 Tap/click a card to move it to a legal position, or drag a card/valid run with a mouse or touchscreen. The existing Tap to Move preference controls automatic tapping; dragging remains available.
 

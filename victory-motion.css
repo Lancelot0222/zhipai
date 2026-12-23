@@ -1,0 +1,6 @@
+/* The supplied 52-card choreography uses the player's existing card artwork. */
+.victory-motion-layer{position:absolute;inset:0;z-index:22;overflow:hidden;pointer-events:auto;touch-action:none;outline:none;isolation:isolate}
+.victory-motion-layer>.card{position:absolute;left:0;top:0!important;margin:0;pointer-events:none;transform-origin:center;will-change:transform;transition:none!important;animation:none!important;user-select:none}
+.victory-motion-layer>.card.down>*{visibility:hidden}
+.victory-celebrating .foundation>.card{visibility:hidden}
+.victory-celebrating>#board,.victory-celebrating>.top,.victory-celebrating>.bottom{pointer-events:none}
