@@ -5,13 +5,14 @@ export const copy=s=>JSON.parse(JSON.stringify(s));
 export const won=s=>s.f.every(x=>x===13);
 export function cardAt(s,a){return a.k==='t'?s.t[a.p][a.i]:a.k==='w'?s.w.at(-1):a.k==='f'&&s.f[a.p]?{s:a.p,r:s.f[a.p],up:true}:null;}
 export function legal(s,a,b){
+ if(a.k==='f')return false;
  let c=cardAt(s,a);if(!c||!c.up)return false;
  if(a.k==='t'){let tail=s.t[a.p].slice(a.i);if(tail.some((v,i)=>!v.up||(i&& (tail[i-1].r!==v.r+1||red(tail[i-1])===red(v)))))return false;}
  if(b.k==='f')return a.k!=='f'&&c.s===b.p&&c.r===s.f[b.p]+1&&(a.k!=='t'||a.i===s.t[a.p].length-1);
  if(b.k==='t'){if(a.k==='t'&&a.p===b.p)return false;let top=s.t[b.p].at(-1);return top?top.up&&top.r===c.r+1&&red(top)!==red(c):c.r===13;}
  return false;
 }
-export function apply(s,m){let n=copy(s);if(m.k==='draw'){if(n.stock.length){let c=n.stock.pop();c.up=true;n.w.push(c);}else{n.stock=n.w.reverse().map(c=>({...c,up:false}));n.w=[];}return n;}
+export function apply(s,m){let n=copy(s);if(m.k==='draw'){if(n.stock.length){for(let i=0,nDraw=Math.min(n.drawCount||1,n.stock.length);i<nDraw;i++){let c=n.stock.pop();c.up=true;n.w.push(c);}}else{n.stock=n.w.reverse().map(c=>({...c,up:false}));n.w=[];}return n;}
  let {a,b}=m;if(!legal(s,a,b))throw Error('illegal move');let cards;
  if(a.k==='t'){cards=n.t[a.p].splice(a.i);let top=n.t[a.p].at(-1);if(top)top.up=true;}
  else if(a.k==='w')cards=[n.w.pop()];else{cards=[{s:a.p,r:n.f[a.p],up:true}];n.f[a.p]--;}

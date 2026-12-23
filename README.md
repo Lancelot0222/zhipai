@@ -1,9 +1,14 @@
-# 接龙残局试玩
+# Classic Solitaire · 30 Endgames
 
-12 个可玩的固定残局，支持移牌、翻牌、提示、撤销及本地进度保存。
+Playable browser demo with Classic Game, Daily Challenge and 30 fixed endgame challenges. Includes the Christmas and original blue themes, English onboarding, saved browser progress, hint and undo.
 
-## GitHub Pages 发布
+Tap/click a card to move it to a legal position, or drag a card/valid run with a mouse or touchscreen. The existing Tap to Move preference controls automatic tapping; dragging remains available.
 
-将此目录内所有文件上传到仓库根目录。进入 Settings → Pages，Source 选择 Deploy from a branch，Branch 选择 main 和 / (root)，保存后等待发布。
+- Full-screen game: https://lancelot0222.github.io/zhipai/game.html
+- Phone/Duo preview: https://lancelot0222.github.io/zhipai/
 
-代码与美术素材位于此目录；无需上传 APK。试玩进度只保存在当前浏览器。牌局和每日挑战仅演示导航。
+## Deployment
+
+GitHub Pages uses `.github/workflows/deploy-pages.yml`. The root HTML/CSS/modules and levels.json are the website source. The `site-assets-*.zip` archives preserve the complete asset directory structure and stay below GitHub's browser upload limit. The workflow extracts them into the published artifact; the archives and repository-only files are not published.
+
+For a local copy, extract each asset archive into this directory and serve the folder with a static HTTP server. Progress stays in the current browser. No APK, testing screenshots or temporary QA pages are part of the website.

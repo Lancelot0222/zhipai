@@ -1,0 +1,7 @@
+/* The current mode follows the lower inner arc; its button hit area stays fixed. */
+.bottom #menu>.mode-label.curved-label{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;min-width:0;margin:0;padding:0;pointer-events:none;line-height:1}
+.bottom #menu>.mode-label.curved-label:after{display:none}
+.bottom #menu>.mode-label.curved-label svg{display:block;width:100%;height:100%;overflow:visible;fill:none;stroke:none}
+.bottom #menu>.mode-label.curved-label text{fill:#fff1ca;stroke:none;font:600 14px Georgia,'Songti SC',serif;letter-spacing:0}
+.bottom #menu:not(.mode-active)>.mode-label.curved-label text{fill:#e5d4a4}
+.bottom .circle>.play-mode-icon{position:relative;top:-10px;margin:0}

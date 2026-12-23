@@ -1,0 +1,28 @@
+/* Layout-only corrections. Keep existing screens, controls and card interactions. */
+:root[data-layout=portrait] #pages[data-screen=customize]>.native-page-header{margin-left:0;margin-right:0;width:100%}
+:root[data-layout=portrait] #pages[data-screen=calendar]>.native-page-header{margin-left:-6px;margin-right:-6px;width:calc(100% + 12px)}
+/* Let long English settings/statistics labels wrap before their trailing controls. */
+.option-row>span:first-child,.skin-row>span:first-child,.native-stat-list dt{min-width:0;overflow-wrap:break-word}
+.native-stat-list>div{gap:16px}
+.native-stat-list dd{flex:none}
+:root[data-skin=christmas][data-layout=portrait] .landing .hero-cards{height:220px}
+:root[data-skin=christmas][data-layout=portrait] .landing>.endgame-entry{margin-top:24px}
+:root[data-skin=christmas][data-layout=portrait] .landing-fine{margin:16px 0 18px}
+:root[data-skin=christmas][data-layout=portrait] .mode-notes>div{padding-top:12px;padding-bottom:12px}
+/* Content that scrolls to the end still clears the bottom pine/ribbon artwork. */
+:root[data-skin=christmas][data-layout=portrait] #pages[data-screen=settings]{padding-bottom:calc(env(safe-area-inset-bottom) + 110px)}
+:root[data-skin=christmas][data-layout=portrait] .mode-notes{background:#032b1b}
+:root[data-skin=christmas][data-layout=wide] .page-title{font-size:20px;padding-left:22px;padding-right:22px}
+/* The wide frame's bows extend below its title: reserve their full height. */
+:root[data-skin=christmas][data-layout=wide] dialog:not(.native-menu):not(.result-modal) .dialog{padding:96px 40px 38px}
+:root[data-skin=christmas][data-layout=wide] dialog:not(.native-menu):not(.result-modal) .dialog-content{max-height:calc((100dvh - 48px)/var(--ui-scale) - 134px)}
+:root[data-skin=christmas][data-layout=wide] .result-modal .dialog{padding:90px 36px 36px}
+/* A scaled native menu needs the same visual inset as its unscaled frame. */
+:root[data-layout=wide] .native-menu{margin-right:calc(18px + 140.65px * (var(--ui-scale) - 1))}
+/* The shared gold-button rule adds vertical margins; results already use gaps. */
+.result-modal .dialog .victory-primary{margin:0}
+:root[data-skin=christmas] .result-modal .dialog .victory-primary{margin:0}
+/* Tutorial artwork also clears the hanging ribbon tails. */
+:root[data-skin=christmas][data-layout=portrait] dialog:has(.legacy-lesson) .dialog{padding-top:80px}
+:root[data-skin=christmas][data-layout=wide] dialog:not(.native-menu):not(.result-modal):has(.legacy-lesson) .dialog{padding-top:106px}
+:root[data-skin=christmas][data-layout=wide] dialog:not(.native-menu):not(.result-modal):has(.legacy-lesson) .dialog-content{max-height:calc((100dvh - 48px)/var(--ui-scale) - 144px)}

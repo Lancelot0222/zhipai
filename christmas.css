@@ -1,0 +1,130 @@
+/* Christmas set: reference palette and artwork, without altering game routes. */
+:root[data-skin="christmas"]{color-scheme:dark;--christmas-gold:#eccb73;--christmas-cream:#fff2cb;--christmas-ink:#06361e}
+:root[data-skin="christmas"] body{background:#022a18 url(assets/christmas/background.png) center/cover fixed;color:var(--christmas-cream);font-family:Georgia,'Songti SC','STSong',serif}
+:root[data-skin="christmas"] #pages,:root[data-skin="christmas"] #pages[data-screen=settings],:root[data-skin="christmas"] #pages[data-screen=calendar],:root[data-skin="christmas"] #pages[data-screen=statistics],:root[data-skin="christmas"] #pages[data-screen=customize]{background:#06391f url(assets/christmas/background.png) center/100% 100% no-repeat;font-family:Georgia,'Songti SC','STSong',serif;color:#fff2cb;background-blend-mode:normal}
+:root[data-skin="christmas"] button{font-family:Georgia,'Songti SC','STSong',serif}
+:root[data-skin="christmas"] .landing h1{font-family:Georgia,'Songti SC',serif;font-size:34px;font-weight:600;color:#fff0c9;letter-spacing:-1px;text-shadow:0 2px 3px #001c0e}
+:root[data-skin="christmas"] .reference-brand{color:#f8e4ad;font-family:Georgia,serif;letter-spacing:2px;font-size:12px;margin-bottom:18px}
+:root[data-skin="christmas"] .landing-sub{font-family:Georgia,serif;color:#fff0ce;font-size:14px;line-height:1.4}
+:root[data-skin="christmas"] .hero-cards{width:100%;max-width:326px;height:246px;margin:4px auto 2px;background:url(assets/christmas/hero.png) center/contain no-repeat;transform:none}
+:root[data-skin="christmas"] .hero-card{visibility:hidden}
+:root[data-skin="christmas"] .gold,:root[data-skin="christmas"] #pages .gold{background:url(assets/christmas/button-red.png) center/100% 145% no-repeat;border:0;color:#fff0c7;font-weight:600;font-family:Georgia,'Songti SC',serif;text-shadow:0 2px 2px #3a0805}
+:root[data-skin="christmas"] #pages .landing .gold{height:62px;font-size:25px;margin:1px 0}
+:root[data-skin="christmas"] .endgame-entry{background:linear-gradient(130deg,#0e6940,#00351b 58%,#002b16);color:#fff0c5;border:2px solid #f4cf6b;box-shadow:0 0 0 2px #765119,inset 0 0 0 2px #073a22,inset 0 3px 6px #71a95c55,0 3px 6px #00160d;font-family:Georgia,serif;font-size:21px!important;font-weight:600!important;margin-top:35px;height:72px;gap:10px;text-shadow:0 2px 3px #001d0f}
+:root[data-skin="christmas"] .entry-gem{background:linear-gradient(140deg,#186d3f,#01341d);border-color:#e9c36b;color:#f8dd8b;box-shadow:inset 0 0 0 1px #47370e}
+:root[data-skin="christmas"] .endgame-entry>b{color:#ffdf89}
+:root[data-skin="christmas"] .landing-fine{font-family:Georgia,serif;color:#f0dfb8;font-size:13px;margin:18px 0 27px}
+:root[data-skin="christmas"] .mode-notes{border:1.5px solid #d9b965;background:#002b17ba;border-radius:13px;box-shadow:inset 0 0 0 1px #315336,0 3px 9px #001d11}
+:root[data-skin="christmas"] .mode-notes strong{font:600 16px Georgia,serif;color:#fff0cc}
+:root[data-skin="christmas"] .mode-notes small{font:13px/1.45 Georgia,serif;color:#f0dfb8}
+:root[data-skin="christmas"] .mode-notes>div>span{color:#f4d781}
+:root[data-skin="christmas"] .mode-notes>div+div{border-color:#e2c15b77}
+:root[data-skin="christmas"] .page-head{margin-bottom:19px;gap:7px}
+:root[data-skin="christmas"] .page-title{background:url(assets/christmas/title.png) center/100% 120% no-repeat;min-height:78px;font:600 22px/1.1 Georgia,'Songti SC',serif;padding:13px 9px 0;color:#073e21;text-shadow:0 1px #ffefa077}
+:root[data-skin="christmas"] .back-button{border:2px solid #e3bc5c;background:linear-gradient(#07512c,#002d19);color:#fff0c4;box-shadow:inset 0 0 0 2px #1c773d;width:40px;height:40px}
+:root[data-skin="christmas"] .difficulty-intro{padding:7px 0 8px}
+:root[data-skin="christmas"] .difficulty-intro h2{font:600 29px/1.2 Georgia,serif;color:#fff0c9;margin-bottom:12px}
+:root[data-skin="christmas"] .difficulty-intro p{font:14px/1.4 Georgia,serif;color:#f7e8c5}
+:root[data-skin="christmas"] .difficulty-choice{background:linear-gradient(110deg,#07533299,#00361bbf);border:2px solid #eccb75;box-shadow:inset 0 0 0 2px #55401b,0 2px 4px #001c11;border-radius:17px;color:#fff0cb;margin:10px 0;min-height:111px;padding:16px 13px}
+:root[data-skin="christmas"] .difficulty-choice strong{font:600 26px/1.1 Georgia,serif}
+:root[data-skin="christmas"] .difficulty-choice small{font:13px/1.35 Georgia,serif;color:#f4e7c6;margin-top:7px}
+:root[data-skin="christmas"] .choice-suit{font-size:36px;min-width:32px;color:#f4d881;text-shadow:0 2px #624216}
+:root[data-skin="christmas"] .difficulty-choice i{border:2px solid #e9c469;width:23px;height:23px;color:#fff0c4}
+:root[data-skin="christmas"] .difficulty-choice.chosen{background:linear-gradient(115deg,#ffe7a2,#e6be5c 65%,#ce992d);border-color:#ffdf85;color:#113e24;box-shadow:inset 0 0 0 2px #815c24,inset 0 4px 8px #fff2b8,0 2px 4px #001d11}
+:root[data-skin="christmas"] .difficulty-choice.chosen small{color:#153f25}
+:root[data-skin="christmas"] .difficulty-choice.chosen .choice-suit{color:#ad001d;text-shadow:0 1px #8b5900}
+:root[data-skin="christmas"] .difficulty-choice.chosen i{background:#074528;border:2px solid #e8c269;color:#fff4cc}
+:root[data-skin="christmas"] .difficulty-choice .recommend{top:2px;right:11px;border:1px solid #76521b;background:#ebcd76;box-shadow:0 1px 2px #483107;font:600 8px/1.5 Georgia,serif;letter-spacing:.2px;padding:1px 4px;color:#224126}
+:root[data-skin="christmas"] .remember{font:15px/1.3 Georgia,serif;color:#ffefc8;margin:17px 0}
+:root[data-skin="christmas"] .remember input{accent-color:#e8bd54}
+:root[data-skin="christmas"] .difficulty-note{background:#002e1ace;border:1px solid #d2ad56;border-radius:5px;color:#ffefc9;font:14px/1.45 Georgia,serif;padding:12px 13px;margin:17px 0 18px}
+:root[data-skin="christmas"] #pages[data-screen=difficulty]>.gold{font-size:23px;height:62px}
+:root[data-skin="christmas"] .game{font-family:Georgia,'Songti SC',serif;background-position:center;background-size:100% 100%}
+:root[data-skin="christmas"] .capsule,:root[data-skin="christmas"] .circle{background:linear-gradient(135deg,#0c5a33,#01351d 60%,#002a16);border-color:#e9c76f;box-shadow:inset 0 0 0 2px #8f5a1e,inset 0 3px 7px #2e87533d,0 2px 3px #00170c}
+:root[data-skin="christmas"] .metrics span,:root[data-skin="christmas"] .clock,:root[data-skin="christmas"] .top-actions button,:root[data-skin="christmas"] .foot-side button,:root[data-skin="christmas"] .circle span{color:#ffedbd}
+:root[data-skin="christmas"] .metrics span+span,:root[data-skin="christmas"] .top-actions button+button,:root[data-skin="christmas"] .foot-side button+button{border-color:#e9c56799}
+:root[data-skin="christmas"] .gold-line{border-bottom-color:#a56f23;box-shadow:0 2px 0 #ffe1a1}
+:root[data-skin="christmas"] .slot{border-color:#b9994e;background-color:#01311bbf;box-shadow:inset 0 1px 4px #001c13}
+:root[data-skin="christmas"] .foundation>img,:root[data-skin="christmas"] .waste>img,:root[data-skin="christmas"] .pile>.empty{opacity:0}
+:root[data-skin="christmas"] .foundation:has(>img)::after{content:'A';position:absolute;inset:0;display:grid;place-items:center;font:34px Georgia,serif;color:#dfbb5c33}
+:root[data-skin="christmas"] .stock:has(>img[alt="回收牌位"])>img{opacity:0}
+:root[data-skin="christmas"] .stock:has(>img[alt="回收牌位"])::after{content:'↻';position:absolute;inset:0;display:grid;place-items:center;font:29px Georgia;color:#e8c37e}
+:root[data-skin="christmas"] .badge{background:#e6cc87;color:#123a22}
+:root[data-skin="christmas"] .help{color:#fff0c7;text-shadow:0 1px 3px #002113}
+:root[data-skin="christmas"] .dialog{background:url(assets/christmas/panel.png) center/100% 100% no-repeat;padding:69px 24px 39px;min-height:290px}
+:root[data-skin="christmas"] .dialog h2{left:20px;right:20px;top:8px;width:auto;height:47px;background:none;display:flex;justify-content:center;align-items:center}
+:root[data-skin="christmas"] .dialog h2 .native-title-text{position:static;width:100%;height:auto;line-height:1.1;color:#fff0c5;font:600 23px/1.15 Georgia,'Songti SC',serif;text-shadow:0 2px 3px #2f0705;white-space:normal;overflow:visible}
+:root[data-skin="christmas"] .dialog p{color:#ffefcb;font-family:Georgia,'Songti SC',serif}
+:root[data-skin="christmas"] .dialog .name{font-size:18px;font-weight:600;margin:8px 0 14px}
+:root[data-skin="christmas"] .dialog .result{border-color:#c7a04d99;padding:12px 0;margin:12px 0}
+:root[data-skin="christmas"] .dialog .result span{color:#f4e1b7;font-size:16px}
+:root[data-skin="christmas"] .dialog .result b{color:#fff0c4;font-size:29px;font-weight:600}
+:root[data-skin="christmas"] .dialog .suits{height:72px;width:160px;margin:0 auto 5px;padding-top:8px;background:url(assets/christmas/laurel.png) center/contain no-repeat;display:flex;justify-content:center;align-items:center;gap:1px;font-size:28px;color:#f4db9b}
+:root[data-skin="christmas"] .dialog .suits em{color:#bd2632}
+:root[data-skin="christmas"] .dialog .gold{font-size:22px;height:53px;margin:8px 0}
+:root[data-skin="christmas"] .secondary{background:linear-gradient(#096339,#013c21 58%,#002e19);border:1.5px solid #dfb95b;color:#fff0c5;box-shadow:inset 0 0 0 1px #6b4c19,inset 0 3px 5px #44865844;font-family:Georgia,'Songti SC',serif}
+:root[data-skin="christmas"] .dialog .row .secondary{font-size:15px}
+:root[data-skin="christmas"] .native-menu .dialog{background:none;padding:0;min-height:0}
+:root[data-skin="christmas"] .apk-game-menu{background-image:url(assets/christmas/panel.png)}
+:root[data-skin="christmas"] .apk-menu-action{background-image:none;background-color:#074929;border:1px solid #e5c46e;border-radius:24px;box-shadow:inset 0 0 0 2px #164a2c,inset 0 3px 7px #267c3f;color:#fff0c7}
+:root[data-skin="christmas"] .apk-menu-action.menu-new{background:url(assets/christmas/button-red.png) center/100% 145% no-repeat;border:0;box-shadow:none}
+:root[data-skin="christmas"] .native-page-header{background:#04371fd9;border-bottom:2px solid #bf9948;box-shadow:inset 0 -4px #052b19;color:#ffe7b0}
+:root[data-skin="christmas"] .native-page-header h1{font:600 21px Georgia,'Songti SC',serif;color:#ffe8b1}
+:root[data-skin="christmas"] .native-page-header>button{color:#f4d88c}
+:root[data-skin="christmas"] .native-page-header .native-home{background:linear-gradient(#0d6339,#013a20);border-color:#deb75b;color:#fff1c5}
+:root[data-skin="christmas"] .settings-box{border:1px solid #d8b35d;border-radius:9px;border-image:none;background:linear-gradient(140deg,#0a5231dc,#012c1cdd);box-shadow:inset 0 0 0 2px #124b2a,0 2px 5px #00160d}
+:root[data-skin="christmas"] .skin-row{color:#f3d88b}
+:root[data-skin="christmas"] .option-row,:root[data-skin="christmas"] .native-setting-action{color:#ffedc4}
+:root[data-skin="christmas"] .option-row small,:root[data-skin="christmas"] .skin-row small{color:#dddbb6}
+:root[data-skin="christmas"] .option-section{color:#f1cf7f}
+:root[data-skin="christmas"] .toggle{background:#092c1b;border-color:#7e753c}
+:root[data-skin="christmas"] .toggle.on{background:#cfa64e;border-color:#e6cc78}
+:root[data-skin="christmas"] .toggle.on:after{background:linear-gradient(#fff4cc,#d5bc71)}
+:root[data-skin="christmas"] .draw-choice button{background:#03341c;border-color:#b79d58;color:#e7d7a9}
+:root[data-skin="christmas"] .draw-choice [aria-pressed=true]{background:#b62629;border-color:#f2d37b;color:#fff0c6}
+:root[data-skin="christmas"] .language-inline-menu{background-image:none;background-color:#043b24;border:1px solid #dbb962;border-radius:8px;box-shadow:0 4px 14px #001a0e}
+:root[data-skin="christmas"] .apk-calendar{background-image:none;background-color:#04371ce6;border:2px solid #b69144;border-radius:15px;box-shadow:inset 0 0 0 2px #145735}
+:root[data-skin="christmas"] .apk-month h2{color:#ffe7ad}
+:root[data-skin="christmas"] .calendar-period,:root[data-skin="christmas"] .calendar-progress{color:#ffebbd}
+:root[data-skin="christmas"] .calendar-progress>div{background:#012718}
+:root[data-skin="christmas"] .apk-week{color:#efcf83}
+:root[data-skin="christmas"] .apk-days>button{background-image:none;background-color:#084e2e;border:1px solid #c8ab5a;border-radius:5px;color:#ffe8b4}
+:root[data-skin="christmas"] .apk-days .selected-day{background:linear-gradient(#cf3439,#8c0918);border-color:#ffe1a0;color:#fff1c5}
+:root[data-skin="christmas"] .apk-days .future-day{background:#022d1a;color:#6c8f74;border-color:#436d4777}
+:root[data-skin="christmas"] .apk-days .blank-day{background:none}
+:root[data-skin="christmas"] .apk-daily-play{background-image:url(assets/christmas/button-red.png);background-size:100% 145%;color:#fff0c7}
+:root[data-skin="christmas"] .custom-picker{background:#043c23e8;border:1px solid #b79a50;border-radius:14px 14px 0 0}
+.custom-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+:root[data-skin="christmas"] .custom-tabs{background:#00311bbf;border:1px solid #bc9b4e;border-radius:9px}
+:root[data-skin="christmas"] .custom-tabs [aria-pressed=true]{background:#a42226;border-radius:7px;color:#fff2c7}
+:root[data-skin="christmas"] .custom-grid button{background:#074d2c;border-color:#9f8f4a;color:#f1e0b2}
+:root[data-skin="christmas"] .custom-grid [aria-pressed=true]{border-color:#ffdc78;background:#12603a}
+:root[data-skin="christmas"] .native-stat-filter,:root[data-skin="christmas"] .native-stat-list{background:#043e27e8;color:#ffe4a1;border-color:#c6aa59}
+:root[data-skin="christmas"] #toast{background:#083d24f5;border-color:#d6b461;color:#fff1c6}
+.royal-art{display:none;pointer-events:none}
+:root[data-face="0"] .card:not(.down),:root[data-face="0"] .sample-card{background:#fcf1d3 url(assets/christmas/card-face.png) center/100% 100% no-repeat;border-color:#c7aa69}
+:root[data-face="0"] .royal-art{display:block;position:absolute;left:8px;right:8px;top:22px;bottom:13px;background-image:url(assets/christmas/royals.png);background-size:300% 100%;background-repeat:no-repeat}
+:root[data-face="0"] .royal-11{background-position:0 50%}:root[data-face="0"] .royal-12{background-position:50% 50%}:root[data-face="0"] .royal-13{background-position:100% 50%}
+:root[data-face="0"] .card[data-rank="11"]>.suit,:root[data-face="0"] .card[data-rank="12"]>.suit,:root[data-face="0"] .card[data-rank="13"]>.suit{visibility:hidden}
+.sample-index{position:relative;font-size:18px;font-family:Georgia,serif;z-index:1}
+.sample-index.red{color:#b3222f}
+:root[data-face="0"] .sample-card .royal-art{top:24px;bottom:7px;left:7px;right:7px}
+:root[data-face="0"] .sample-card[data-rank="12"]>b,:root[data-face="0"] .sample-card[data-rank="13"]>b{visibility:hidden}
+#christmas-snow{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden}
+#christmas-snow[hidden]{display:none!important}
+#christmas-snow i{position:absolute;left:var(--x);top:-14px;height:var(--size);width:var(--size);border-radius:50%;background:#fff9e9;box-shadow:0 0 4px #fff6d288;opacity:.5;animation:christmas-snowfall var(--duration) linear infinite;animation-delay:var(--delay)}
+@keyframes christmas-snowfall{0%{transform:translate3d(0,-12px,0);opacity:0}8%{opacity:.6}90%{opacity:.55}100%{transform:translate3d(var(--drift),110vh,0);opacity:0}}
+@media(max-width:359px){:root[data-skin="christmas"] .landing h1{font-size:29px}:root[data-skin="christmas"] .hero-cards{height:218px}:root[data-skin="christmas"] .endgame-entry{font-size:18px!important}:root[data-skin="christmas"] .page-title{font-size:19px;min-height:72px}:root[data-skin="christmas"] .difficulty-intro h2{font-size:25px}:root[data-skin="christmas"] .difficulty-choice strong{font-size:24px}:root[data-skin="christmas"] .difficulty-choice small{font-size:11px}:root[data-skin="christmas"] .difficulty-note{font-size:12px}}
+@media(prefers-reduced-motion:reduce){#christmas-snow{display:none}#christmas-snow i{animation:none}}
+[data-christmas-icon]{display:none}
+:root[data-skin="christmas"] [data-christmas-icon]{display:block;line-height:0}
+:root[data-skin="christmas"] #daily>img,:root[data-skin="christmas"] #hint>img,:root[data-skin="christmas"] #undo>img,:root[data-skin="christmas"] #options>img{display:none}
+:root[data-skin="christmas"] [data-christmas-icon] svg{stroke:#f5d885;stroke-width:1.7;fill:none;width:29px;height:29px;stroke-linecap:round;stroke-linejoin:round}
+:root[data-skin="christmas"] #options [data-christmas-icon] svg{width:23px;height:23px}
+:root[data-skin="christmas"] .dialog .suits{position:relative;background:none;width:180px;height:84px;padding:0;gap:2px;font-size:26px;isolation:isolate}
+:root[data-skin="christmas"] .dialog .suits:before,:root[data-skin="christmas"] .dialog .suits:after{content:'';position:absolute;top:0;bottom:0;width:48px;background:url(assets/christmas/laurel.png) center/contain no-repeat;filter:brightness(1.3) saturate(.85);z-index:-1}
+:root[data-skin="christmas"] .dialog .suits:before{left:0}
+:root[data-skin="christmas"] .dialog .suits:after{right:0;transform:scaleX(-1)}
+/* Keep the original Cancel action inside the menu, above the frame's bow. */
+:root[data-skin="christmas"] .apk-game-menu{height:300px}
+:root[data-skin="christmas"] .apk-menu-cancel{top:232px;height:28px;font-size:14px!important;line-height:1.2}

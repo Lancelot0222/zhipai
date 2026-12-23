@@ -1,0 +1,149 @@
+/* Actual viewport adaptation. Preview dimensions live only in preview.mjs. */
+:root{--card-height:71.5px}
+.top-cards,.slot,.card,.empty{height:var(--card-height)}
+:root[data-layout=wide] body{overflow-x:hidden;min-height:100dvh;align-items:flex-start}
+:root[data-layout=wide] #stage{margin:auto}
+:root[data-layout=wide] .safe{height:16px;padding:2px 24px;font-size:8px}
+:root[data-layout=wide] .top{height:56px;padding:2px 27px 0;gap:13px}
+:root[data-layout=wide] .metrics{width:235px}
+:root[data-layout=wide] .clock{width:200px}
+:root[data-layout=wide] .top-actions{flex:1;max-width:225px;margin-left:auto}
+:root[data-layout=wide] .top-actions button{min-width:70px}
+:root[data-layout=wide] .gold-line{height:16px;margin:0 22px 12px}
+:root[data-layout=wide] #board{width:630px}
+:root[data-layout=wide] .top-cards,:root[data-layout=wide] .tableau{margin-left:24px;margin-right:8px;gap:6px}
+:root[data-layout=wide] .tableau{margin-top:12px}
+:root[data-layout=wide] .pile{height:calc(var(--game-height) - 228px)}
+:root[data-layout=wide] .card{border-radius:6px}
+:root[data-layout=wide] .card .rank{top:7px;left:6px;font-size:22px;height:25px;line-height:24px}
+:root[data-layout=wide] .card .rank small{font-size:21px;line-height:24px}
+:root[data-layout=wide] .card .suit{top:39px;height:43px;line-height:43px;font-size:44px}
+:root[data-layout=wide] .card .inverse{bottom:7px;right:6px;font-size:14px;line-height:16px;height:16px}
+:root[data-layout=wide] .card .royal-art{top:35px;bottom:20px;left:12px;right:12px}
+:root[data-layout=wide] .badge{font-size:15px;padding:2px 5px}
+:root[data-layout=wide] .bottom{left:auto;right:18px;top:101px;bottom:29px;width:93px;height:auto;flex-direction:column;gap:12px;justify-content:space-between;border-left:1px solid #d6b56466;padding-left:13px}
+:root[data-layout=wide] .foot-side{width:79px;height:123px;flex-direction:column;border-radius:13px;border-width:2px;flex:none}
+:root[data-layout=wide] .foot-side button{width:100%;min-height:58px;flex:1;font-size:13px}
+:root[data-layout=wide] .foot-side button+button{border-left:0;border-top:1px solid #d9bb6a88}
+:root[data-layout=wide] .foot-side button img{height:27px;width:33px;object-fit:contain}
+:root[data-layout=wide] .circle{width:79px;height:79px;flex:none}
+:root[data-layout=wide] .circle img{height:42px;width:49px}
+:root[data-layout=wide] .circle span{font-size:15px}
+:root[data-layout=wide] .help{left:24px;right:145px;bottom:6px;font-size:11px;min-height:14px}
+:root[data-layout=wide] #pages{width:100%;max-width:none;min-height:100dvh;padding:24px 38px;box-sizing:border-box}
+/* Home: artwork on the left, the two existing actions on the right. */
+:root[data-layout=wide] #pages[data-screen=home]{display:flex;align-items:center;justify-content:center}
+:root[data-layout=wide] .landing{width:100%;max-width:1120px;min-height:calc(100dvh - 90px);padding:27px 0;display:grid;grid-template-columns:1fr 1.08fr;grid-template-rows:auto auto auto auto auto;column-gap:54px;align-content:center;position:relative}
+:root[data-layout=wide] .landing:after{content:'';position:absolute;left:47.2%;top:6%;bottom:6%;width:1px;background:linear-gradient(transparent,#e6c575 12%,#e6c575 88%,transparent)}
+:root[data-layout=wide] .reference-brand{grid-column:1;grid-row:1;text-align:center;margin:0 0 13px;font-size:12px}
+:root[data-layout=wide] .landing h1{grid-column:1;grid-row:2;margin:0 0 10px;font-size:clamp(28px,3.8vw,42px);white-space:nowrap}
+:root[data-layout=wide] .landing-sub{grid-column:1;grid-row:3;margin:0;font-size:15px}
+:root[data-layout=wide] .hero-cards{grid-column:1;grid-row:4/7;height:clamp(220px,43vh,330px);max-width:380px;margin:8px auto 0}
+:root[data-layout=wide] #pages .landing>.gold{grid-column:2;grid-row:1/3;height:76px;font-size:31px;margin:0 0 13px;align-self:center}
+:root[data-layout=wide] .landing>.endgame-entry{grid-column:2;grid-row:3/5;height:77px;margin:12px 0 0;font-size:25px!important}
+:root[data-layout=wide] .landing-fine{grid-column:2;grid-row:5;margin:17px 0;font-size:15px}
+:root[data-layout=wide] .mode-notes{grid-column:2;grid-row:6;padding:10px 15px}
+:root[data-layout=wide] .mode-notes>div{padding:12px 0}
+:root[data-layout=wide] .mode-notes strong{font-size:18px}
+:root[data-layout=wide] .mode-notes small{font-size:14px}
+/* Difficulty: same controls, laid out across the wider screen. */
+:root[data-layout=wide] #pages[data-screen=difficulty]{display:grid;grid-template-columns:.8fr 1.4fr;column-gap:38px;align-content:center;padding:28px 40px;min-height:100dvh}
+:root[data-layout=wide] .page-head{grid-column:1;grid-row:1;margin:0 0 10px}
+:root[data-layout=wide] .page-title{font-size:25px;min-height:86px}
+:root[data-layout=wide] .difficulty-intro{grid-column:1;grid-row:2;padding:12px 0;align-self:center}
+:root[data-layout=wide] .difficulty-intro h2{font-size:31px}
+:root[data-layout=wide] .difficulty-options{grid-column:2;grid-row:1/5}
+:root[data-layout=wide] .difficulty-choice{min-height:115px;margin:0 0 13px;padding:20px}
+:root[data-layout=wide] .difficulty-choice strong{font-size:27px}
+:root[data-layout=wide] .difficulty-choice small{font-size:14px}
+:root[data-layout=wide] .difficulty-choice .recommend{font-size:9px;padding:2px 5px}
+:root[data-layout=wide] .remember{grid-column:1;grid-row:3;min-height:44px;margin:4px 0;align-items:center;font-size:16px}
+:root[data-layout=wide] .difficulty-note{grid-column:1;grid-row:4;font-size:14px;line-height:1.5;margin:8px 0 0;padding:15px}
+:root[data-layout=wide] #pages[data-screen=difficulty]>.gold{grid-column:2;grid-row:5;height:68px;font-size:27px;margin:3px 0 0}
+/* Existing native secondary pages retain their actions. */
+:root[data-layout=wide] #pages[data-screen=settings],:root[data-layout=wide] #pages[data-screen=calendar],:root[data-layout=wide] #pages[data-screen=statistics],:root[data-layout=wide] #pages[data-screen=customize]{padding:12px 30px 24px}
+:root[data-layout=wide] .native-page-header{height:58px;margin:0 0 16px;width:100%}
+:root[data-layout=wide] .native-page-header>button{top:6px}
+:root[data-layout=wide] .native-page-header .native-home{top:14px}
+:root[data-layout=wide] #pages[data-screen=settings]{display:grid;grid-template-columns:1fr 1fr;column-gap:26px;align-content:start}
+:root[data-layout=wide] #pages[data-screen=settings]>.native-page-header{grid-column:1/-1;grid-row:1}
+:root[data-layout=wide] #pages[data-screen=settings]>.settings-box:nth-child(2){grid-column:1;grid-row:2/5}
+:root[data-layout=wide] #pages[data-screen=settings]>.option-section:nth-child(3){grid-column:2;grid-row:2;margin:0 0 8px}
+:root[data-layout=wide] #pages[data-screen=settings]>.settings-box:nth-child(4){grid-column:2;grid-row:3/7}
+:root[data-layout=wide] #pages[data-screen=settings]>.option-section:nth-child(5){grid-column:1;grid-row:5;margin:16px 0 8px}
+:root[data-layout=wide] #pages[data-screen=settings]>.settings-box:nth-child(6){grid-column:1;grid-row:6}
+:root[data-layout=wide] .option-row{min-height:49px}
+:root[data-layout=wide] .skin-row{min-height:76px}
+:root[data-layout=wide] .apk-calendar{width:min(100%,760px);height:calc(100dvh - 114px);min-height:400px;aspect-ratio:auto;margin:auto;background-image:none;background-color:#04371ce6;border:2px solid #b69144;border-radius:15px}
+:root[data-layout=wide] .calendar-period{top:23px;left:25px;font-size:16px}
+:root[data-layout=wide] .calendar-progress{top:25px;left:35%;right:9%;font-size:14px}
+:root[data-layout=wide] .apk-month{top:83px;left:15%;right:15%;height:35px}
+:root[data-layout=wide] .apk-month h2{font-size:21px;color:#ffe7ad}
+:root[data-layout=wide] .apk-week{top:127px;height:26px;left:9%;right:9%;font-size:16px}
+:root[data-layout=wide] .apk-days{top:161px;bottom:91px;left:9%;right:9%;gap:5px}
+:root[data-layout=wide] .apk-days b{font-size:20px}
+:root[data-layout=wide] .apk-daily-play{bottom:14px;left:25%;width:50%;height:57px;font-size:23px}
+:root[data-layout=wide] #pages[data-screen=customize]{display:grid;grid-template-columns:40% 1fr;grid-template-rows:58px 1fr;gap:17px 24px;height:100dvh;overflow:hidden}
+:root[data-layout=wide] #pages[data-screen=customize]>.native-page-header{grid-column:1/-1;grid-row:1}
+:root[data-layout=wide] .custom-preview{grid-column:1;grid-row:2;height:100%;min-height:0;margin:0;border:1px solid #b79a50;border-radius:12px;gap:10px}
+:root[data-layout=wide] .sample-card{width:66px;height:96px}
+:root[data-layout=wide] .custom-preview>img{width:66px;height:96px}
+:root[data-layout=wide] .custom-picker{grid-column:2;grid-row:2;min-height:0;padding:12px;overflow:auto;border-radius:12px}
+:root[data-layout=wide] .custom-tabs{position:sticky;top:0;z-index:2;margin:0 0 14px}
+:root[data-layout=wide] .custom-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+:root[data-layout=wide] .native-stat-filter{max-width:800px;margin:auto}
+:root[data-layout=wide] .native-stat-list{max-width:800px;margin:16px auto;display:grid;grid-template-columns:1fr 1fr;column-gap:35px;padding:12px 24px}
+/* Wide dialog: emblem/name left, stats and existing actions right. */
+:root[data-layout=wide] dialog{width:640px}
+:root[data-layout=wide] .dialog{width:640px;min-height:0;padding:65px 31px 29px}
+:root[data-layout=wide] .dialog-content{max-height:calc((100dvh - 150px)/var(--ui-scale));padding:0 3px}
+:root[data-layout=wide] .dialog h2{left:65px;right:65px;top:7px;height:49px}
+:root[data-layout=wide] .dialog h2 .native-title-text{font-size:27px}
+:root[data-layout=wide] .dialog-content:has(>.result){display:grid;grid-template-columns:.85fr 1.35fr;column-gap:25px;align-items:center;max-height:calc((100dvh - 150px)/var(--ui-scale))}
+:root[data-layout=wide] .dialog-content>.suits{grid-column:1;grid-row:1/4;align-self:start;margin:12px auto 0;width:160px;height:96px;font-size:28px}
+:root[data-layout=wide] .dialog-content>.name{grid-column:1;grid-row:4/6;font-size:21px;align-self:start;margin:0 0 22px}
+:root[data-layout=wide] .dialog-content>.result{grid-column:2;grid-row:1;padding:8px 0;margin:0;border-bottom:1px solid #c7a04d99;border-top:0}
+:root[data-layout=wide] .dialog-content>.result b{font-size:31px}
+:root[data-layout=wide] .dialog-content:has(>.result)>p:not(.name){grid-column:2;grid-row:2;font-size:15px;margin:12px 0 6px}
+:root[data-layout=wide] .dialog-content:has(>.result)>.gold{grid-column:2;grid-row:3;height:58px;margin:5px 0;font-size:25px}
+:root[data-layout=wide] .dialog-content:has(>.result)>.row{grid-column:2;grid-row:4/6;gap:10px;margin-top:6px}
+:root[data-layout=wide] .dialog .row .secondary{font-size:17px;height:39px}
+:root[data-layout=wide] .dialog-content .rules{max-width:510px;margin:auto;text-align:left}
+:root[data-layout=wide] .dialog-content .rules p{font-size:15px;line-height:1.65;margin:8px 0 15px}
+:root[data-layout=wide] .native-menu{width:281.3px;margin:auto 18px auto auto}
+:root[data-layout=wide] .native-menu .dialog{width:281.3px;padding:0}
+:root[data-layout=wide] .native-menu .dialog-content{max-height:none;padding:0;overflow:visible}
+@media(min-width:640px) and (max-height:610px) and (orientation:landscape){
+:root[data-layout=wide] #pages[data-screen=home]{padding-top:12px;padding-bottom:12px}
+:root[data-layout=wide] .landing{min-height:calc(100dvh - 30px);padding:15px 0;column-gap:40px}
+:root[data-layout=wide] .hero-cards{height:210px}
+:root[data-layout=wide] .landing h1{font-size:31px}
+:root[data-layout=wide] .mode-notes>div{padding:8px 0}
+:root[data-layout=wide] .landing-fine{margin:12px 0}
+:root[data-layout=wide] #pages[data-screen=difficulty]{padding:18px 32px;column-gap:30px}
+:root[data-layout=wide] .difficulty-choice{min-height:97px;margin-bottom:10px;padding:15px}
+:root[data-layout=wide] .difficulty-intro h2{font-size:27px}
+:root[data-layout=wide] .difficulty-note{font-size:13px;padding:11px}
+}
+:root[data-layout=wide][data-skin=christmas] body,:root[data-layout=wide][data-skin=christmas] #pages{background-image:url(assets/christmas/background-landscape.png)}
+:root[data-layout=wide] #app[style*="christmas/background.png"],:root[data-layout=wide] .custom-preview[style*="christmas/background.png"]{background-image:url(assets/christmas/background-landscape.png)!important}
+:root[data-layout=wide][data-skin=christmas] .dialog{background-image:url(assets/christmas/panel-landscape.png)}
+:root[data-layout=wide][data-skin=christmas] .native-menu .dialog{background:none}
+:root[data-layout=wide][data-skin=christmas] .foot-side{background:none;border:0;box-shadow:none;border-radius:0;gap:10px;height:138px}
+:root[data-layout=wide][data-skin=christmas] .foot-side button{border:2px solid #dfbd68;border-radius:13px;background:linear-gradient(145deg,#aa1720,#5b050d);box-shadow:inset 0 0 0 2px #754315,inset 0 3px 5px #ea757c55;min-height:64px}
+:root[data-layout=wide][data-skin=christmas] .foot-side button+button{border:2px solid #dfbd68}
+:root[data-layout=wide][data-skin=christmas] .bottom{gap:10px}
+
+:root[data-layout=wide] .bottom{bottom:24px;gap:8px}
+:root[data-layout=wide] .circle{width:74px;height:74px}
+:root[data-layout=wide][data-skin=christmas] .foot-side{height:auto;flex:1;min-height:0;gap:8px}
+:root[data-layout=wide][data-skin=christmas] .foot-side button{min-height:0;flex:1}
+:root[data-layout=wide] .custom-grid span{font-size:12px}
+:root[data-layout=wide] .dialog-content>.suits{width:205px;height:153px;align-self:center;margin:0 auto;font-size:33px}
+:root[data-layout=wide] .dialog-content>.suits:before,:root[data-layout=wide] .dialog-content>.suits:after{width:63px;filter:brightness(1.65) saturate(.85)}
+:root[data-layout=wide] .dialog-content>.name{align-self:center;font-size:20px;margin:0 0 8px}
+
+:root{--safe-left:env(safe-area-inset-left,0px);--safe-right:env(safe-area-inset-right,0px);--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-layout=wide] body{padding:var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left)}
+:root[data-layout=wide] .dialog-content:has(>.result){grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr)}
+:root[data-layout=wide] .dialog-content>.name{overflow-wrap:anywhere;line-height:1.5}

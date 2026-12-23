@@ -1,0 +1,60 @@
+/* Reference-led result composition; isolated from rules/tutorial/menu dialogs. */
+.result-modal .dialog{height:500px;min-height:0;padding:65px 24px 37px;max-height:calc((100dvh - 28px)/var(--ui-scale))}
+.result-modal .dialog-content{height:100%;max-height:100%;padding:0;overflow-y:auto;scrollbar-width:thin}
+.victory-layout{display:flex;flex-direction:column;gap:12px;height:100%;min-width:0;color:#fff1cb}
+.victory-summary{flex:none;min-width:0;text-align:center}
+.victory-crest{display:block;width:198px;height:96px;object-fit:contain;margin:0 auto}
+.result-modal .victory-name{font:600 21px/1.22 Georgia,'Songti SC',serif;margin:8px 0 11px;color:#fff0c8;text-wrap:balance;overflow-wrap:normal}
+.victory-divider{height:17px;position:relative;display:flex;align-items:center;justify-content:center;margin:0}
+.victory-divider:before{content:'';height:1px;position:absolute;left:0;right:0;top:8px;background:linear-gradient(90deg,transparent,#ddb965 12%,#ffe5a1 50%,#ddb965 88%,transparent)}
+.victory-divider>img{position:relative;display:block;width:40px;height:23px;object-fit:contain}
+.victory-details{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-height:0;min-width:0}
+.victory-stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0;padding:8px 8px 12px;border-bottom:1px solid #d8b56b88;text-align:center}
+.victory-stats dt{font:600 16px/1.25 Georgia,'Songti SC',serif;color:#fff0cb}
+.victory-stats dd{font:600 29px/1.15 Georgia,serif;color:#fff1c9;margin:7px 0 0;font-variant-numeric:tabular-nums}
+.result-modal .victory-next{font:600 18px/1.3 Georgia,'Songti SC',serif;margin:0;text-align:center;color:#ffedc0;text-wrap:balance}
+.result-modal .victory-primary{height:53px;min-height:53px;margin:0;padding:8px 12px;font-size:23px;flex:none}
+.victory-actions{display:grid;grid-template-columns:1fr 1fr;gap:11px;flex:none}
+.result-modal .victory-actions .secondary{margin:0;height:38px;min-height:38px;padding:4px 6px;font:600 17px/1.15 Georgia,'Songti SC',serif;white-space:nowrap}
+:root[data-skin=christmas] .result-modal .dialog h2{left:20px;right:20px;top:8px;height:47px}
+:root[data-skin=christmas] .result-modal .dialog h2 .native-title-text{font:600 22px/1.1 Georgia,'Songti SC',serif;white-space:normal;overflow:visible;text-wrap:balance}
+:root[data-layout=wide] .result-modal{width:640px}
+:root[data-layout=wide] .result-modal .dialog{width:640px;height:340px;padding:66px 32px 32px}
+:root[data-layout=wide] .victory-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:24px;height:100%}
+:root[data-layout=wide] .victory-summary{display:flex;flex-direction:column;align-items:center;justify-content:center;padding-right:21px;border-right:1px solid #c7a25199}
+:root[data-layout=wide] .victory-crest{width:195px;height:111px;max-width:100%;margin:0}
+:root[data-layout=wide] .result-modal .victory-name{font-size:20px;line-height:1.3;margin:13px 0 0}
+:root[data-layout=wide] .victory-divider{display:none}
+:root[data-layout=wide] .victory-stats{padding:0 0 8px}
+:root[data-layout=wide] .victory-stats dt{font-size:16px}
+:root[data-layout=wide] .victory-stats dd{font-size:31px;margin-top:6px}
+:root[data-layout=wide] .result-modal .victory-next{font-size:17px}
+:root[data-layout=wide] .result-modal .victory-primary{height:55px;min-height:55px;font-size:25px}
+:root[data-layout=wide] .result-modal .victory-actions .secondary{height:38px;font-size:17px}
+:root[data-layout=wide][data-skin=christmas] .result-modal .dialog h2{left:65px;right:65px;top:7px;height:49px}
+:root[data-layout=wide][data-skin=christmas] .result-modal .dialog h2 .native-title-text{font-size:27px}
+/* Keep the classic blue frame usable without changing its native title art. */
+:root[data-skin=classic] .result-modal .victory-divider>img{display:none}
+:root[data-skin=classic] .result-modal .victory-primary{font-size:21px}
+#victory-board-header{display:none;position:absolute;top:8px;left:18px;right:18px;height:49px;align-items:center;gap:12px}
+#victory-board-header>svg{width:20px;height:24px;stroke:#f4d27c;stroke-width:2;flex:none}
+.victory-header-metrics{flex:1;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;height:46px;border:2px solid #eac971;border-radius:28px;background:#02351e;box-shadow:inset 0 0 0 1px #795220;text-align:center}
+.victory-header-metrics>span{font:600 13px/1.15 Georgia,serif;color:#ffedc1}
+.victory-header-metrics b{display:block;font-size:18px;margin-top:1px}
+body:has(.result-modal[open]) #victory-board-header{display:flex}
+body:has(.result-modal[open]) #app>.safe{height:0;visibility:hidden}
+body:has(.result-modal[open]) #app>.top{visibility:hidden}
+:root[data-layout=portrait] .result-modal{translate:0 10px}
+:root[data-layout=wide] #victory-board-header{left:38px;right:38px;top:14px;gap:24px}
+:root[data-layout=wide] .victory-header-metrics{max-width:520px;margin:auto}
+:root[data-layout=wide] body:has(.result-modal[open]) #app>.safe{height:16px}
+/* Keep both lower buttons fully inside the frame on the portrait canvas. */
+:root[data-layout=portrait] .victory-layout{gap:10px}
+:root[data-layout=portrait] .victory-crest{height:90px}
+:root[data-layout=portrait] .result-modal .victory-name{margin-top:6px;margin-bottom:8px}
+:root[data-layout=portrait] .victory-divider{height:13px}
+:root[data-layout=portrait] .victory-divider:before{top:6px}
+.victory-divider>img{width:64px;height:28px;object-fit:cover}
+:root[data-layout=portrait] .victory-stats{padding-top:6px;padding-bottom:10px}
+.result-modal .victory-primary:focus-visible{border-radius:30px;outline:2px solid #fff0b5;outline-offset:2px}
+.result-modal #panel:focus{outline:none}

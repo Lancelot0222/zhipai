@@ -1,0 +1,5 @@
+/* Same card artwork and pile geometry; only the input/flight layer is new. */
+#board .card{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#card-motion-layer{position:absolute;inset:0;pointer-events:none;z-index:15;overflow:visible}
+#card-motion-layer .card-flight{position:absolute;pointer-events:none;transform-origin:top left}
+#card-motion-layer .card{pointer-events:none;cursor:grabbing}

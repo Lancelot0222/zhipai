@@ -1,0 +1,27 @@
+/* English navigation uses short labels with full accessible names, not clipping. */
+:root:lang(en) .top-actions{min-width:0;justify-content:initial}
+:root:lang(en) .top-actions button:first-child,:root:lang(en) .top-actions button+button{width:50%;min-width:0;flex:1;padding:3px 2px;font-size:12px;line-height:1.2;gap:3px}
+:root:lang(en) .top-actions button>span:last-child{display:block;max-width:100%;min-width:0;white-space:nowrap;text-align:center}
+:root:lang(en) .bottom .foot-side button{min-width:0;padding:4px 3px;gap:3px}
+:root:lang(en) .bottom .mode-label,:root:lang(en) .bottom #hint>span:last-child,:root:lang(en) .bottom #undo>span:last-child{max-width:100%;min-width:0;font-size:12px;line-height:1.2;white-space:nowrap;text-align:center}
+:root:lang(en) .bottom .circle{padding:6px 4px;gap:2px}
+:root:lang(en) .bottom .circle>.mode-label{font-size:13px;line-height:1.2;margin-top:3px}
+:root:lang(en) .custom-tabs button{min-width:0;font-size:12px!important}
+:root:lang(en) .native-page-header h1{font-size:20px;line-height:1.2;text-wrap:balance}
+:root:lang(en) .dialog h2 .native-title-text{font-size:21px;line-height:1.15;text-wrap:balance}
+:root:lang(en) .guide-coach h2,:root:lang(en) .legacy-lesson strong{overflow-wrap:normal;text-wrap:balance}
+:root[data-layout=wide]:lang(en) .top-actions button:first-child,:root[data-layout=wide]:lang(en) .top-actions button+button{font-size:13px;min-width:0}
+:root[data-layout=wide]:lang(en) .bottom .circle>.mode-label{font-size:12px}
+:root[data-layout=wide]:lang(en) .bottom .foot-side button{padding:4px 5px}
+/* Recycling art must not depend on whether its accessible name is translated. */
+:root[data-skin=christmas] .stock:has(>img[alt="Recycle stock"])>img{opacity:0}
+:root[data-skin=christmas] .stock:has(>img[alt="Recycle stock"])::after{content:'↻';position:absolute;inset:0;display:grid;place-items:center;font:29px Georgia;color:#e8c37e}
+
+/* Classic gold ribbons keep their original artwork; English titles can wrap. */
+:root[data-skin=classic]:lang(en) .dialog h2 .native-title-text{left:18px;right:18px;top:5px;width:auto;height:32px;font-size:15px;line-height:1.05;white-space:normal;overflow:visible;text-overflow:clip;display:flex;align-items:center;justify-content:center}
+:root[data-layout=wide][data-skin=classic]:lang(en) .dialog h2{left:50%;right:auto;top:-9.6px;width:193.44px;height:44.16px;transform:translateX(-50%)}
+
+/* Leave room for Endgame inside the left capsule end, rather than the bounding box. */
+:root[data-layout=portrait]:lang(en) .bottom #regular{width:58%;padding-left:6px;padding-right:2px}
+:root[data-layout=portrait]:lang(en) .bottom #daily{width:42%}
+:root[data-layout=portrait]:lang(en) .bottom #regular[data-play-mode=endgame]>.mode-label{font-size:11px;max-width:100%}

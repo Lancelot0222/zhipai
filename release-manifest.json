@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-23",
+  "entry": "game.html",
+  "codeFiles": [
+    "adaptive.css",
+    "app.mjs",
+    "card-input.css",
+    "card-input.mjs",
+    "christmas.css",
+    "compact-labels.css",
+    "curved-label.css",
+    "engine.mjs",
+    "game-modes.mjs",
+    "game.html",
+    "hint-worker.mjs",
+    "index.html",
+    "layout-safety.css",
+    "levels.json",
+    "native-pages.mjs",
+    "navigation.css",
+    "navigation.mjs",
+    "new-player-guide.css",
+    "new-player-guide.mjs",
+    "preview.css",
+    "preview.mjs",
+    "search.mjs",
+    "style.css",
+    "themes.mjs",
+    "victory.css",
+    "victory.mjs"
+  ],
+  "assetFiles": 234,
+  "archives": [
+    {
+      "name": "site-assets-1.zip",
+      "files": 111,
+      "bytes": 6076545
+    },
+    {
+      "name": "site-assets-2.zip",
+      "files": 50,
+      "bytes": 6838430
+    },
+    {
+      "name": "site-assets-3.zip",
+      "files": 40,
+      "bytes": 7075479
+    },
+    {
+      "name": "site-assets-4.zip",
+      "files": 6,
+      "bytes": 5870640
+    },
+    {
+      "name": "site-assets-5.zip",
+      "files": 2,
+      "bytes": 4921781
+    },
+    {
+      "name": "site-assets-6.zip",
+      "files": 4,
+      "bytes": 5920908
+    },
+    {
+      "name": "site-assets-7.zip",
+      "files": 2,
+      "bytes": 4613931
+    },
+    {
+      "name": "site-assets-8.zip",
+      "files": 14,
+      "bytes": 6842553
+    },
+    {
+      "name": "site-assets-9.zip",
+      "files": 5,
+      "bytes": 884048
+    }
+  ]
+}

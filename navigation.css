@@ -1,0 +1,42 @@
+/* Operate surface: feedback is local to the mode controls, never an extra step. */
+.bottom [data-play-mode]{position:relative;isolation:isolate;transition:background-color 160ms ease-out,border-color 160ms ease-out,box-shadow 160ms ease-out,color 160ms ease-out}
+.bottom #regular>img,.bottom #menu>img{display:none}
+.play-mode-icon{display:block;line-height:0;flex:none;width:34px;height:32px;transition:transform 140ms cubic-bezier(.16,1,.3,1),opacity 160ms ease-out}
+.play-mode-icon svg{display:block;width:100%;height:100%;filter:drop-shadow(0 2px 1px #00180c77)}
+.bottom .circle>.play-mode-icon{width:45px;height:44px}
+.bottom [data-play-mode]>span:last-child{position:relative;line-height:1.25}
+.bottom [data-play-mode]:not(.mode-active) .play-mode-icon{opacity:.82}
+.bottom [data-play-mode]:active .play-mode-icon,.bottom [data-play-mode]:active [data-christmas-icon]{transform:scale(.88)}
+.bottom [data-play-mode].mode-active>span:last-child{font-weight:700;color:#fff6d7}
+.bottom [data-play-mode].mode-active>span:last-child:after{content:'';position:absolute;left:20%;right:20%;bottom:-4px;height:2px;border-radius:2px;background:#ffe396}
+.bottom [data-play-mode].mode-active:before{content:'';position:absolute;right:7px;top:5px;width:5px;height:5px;transform:none;border-radius:50%;background:#fff0af;border:1px solid #a76a18;box-shadow:0 1px 2px #001f12}
+.bottom .circle[data-play-mode].mode-active:before{top:3px;right:8px;left:auto;width:6px;height:6px}
+.bottom .circle[data-play-mode]:not(.mode-active){border-color:#a99962;box-shadow:inset 0 0 0 2px #665328,0 2px 4px #00150e88}
+.bottom .circle[data-play-mode]:not(.mode-active):before,.bottom .circle[data-play-mode]:not(.mode-active):after{opacity:.5}
+:root[data-skin=christmas] .bottom [data-play-mode].mode-active{background:linear-gradient(140deg,#b72831,#720d1b);box-shadow:inset 0 0 0 1px #f3ce79,inset 0 3px 6px #ed77714d,0 3px 7px #00170eaa}
+:root[data-skin=christmas] .bottom .foot-side [data-play-mode].mode-active{border-radius:25px}
+:root[data-skin=classic] .bottom [data-play-mode].mode-active{background:linear-gradient(140deg,#367dc7,#073b88);box-shadow:inset 0 0 0 1px #f3ce79,inset 0 3px 6px #84bbf14d,0 3px 7px #001729aa}
+#mode-feedback{position:absolute;z-index:7;bottom:132px;left:50%;transform:translateX(-50%);max-width:calc(100% - 30px);padding:7px 15px;border:1px solid #d2b569;border-radius:20px;background:#063c25ed;color:#fff0c7;font-size:12px;line-height:1.45;white-space:nowrap;pointer-events:none;box-shadow:0 3px 9px #00170e55}
+:root[data-skin=classic] #mode-feedback{background:#07356aee}
+:root[data-layout=wide] #mode-feedback{bottom:19px;left:324px;font-size:13px;padding:6px 15px;max-width:560px}
+:root[data-layout=wide] .bottom .play-mode-icon{width:35px;height:32px}
+:root[data-layout=wide] .bottom .circle>.play-mode-icon{width:41px;height:38px}
+:root[data-layout=wide] .bottom [data-play-mode].mode-active:before{right:6px;top:6px}
+:root[data-layout=wide][data-skin=christmas] .bottom .foot-side [data-play-mode].mode-active{border-color:#ffdf8c;border-radius:13px;background:linear-gradient(140deg,#c5363c,#881424)}
+:root[data-layout=wide] .bottom .circle[data-play-mode].mode-active{border-color:#ffe49a}
+@media(hover:hover){.bottom [data-play-mode]:hover .play-mode-icon{transform:translateY(-2px)}.bottom [data-play-mode]:active .play-mode-icon{transform:scale(.88)}}
+@media(prefers-reduced-motion:reduce){.bottom [data-play-mode],.play-mode-icon{transition:none}.bottom [data-play-mode]:active .play-mode-icon,.bottom [data-play-mode]:hover .play-mode-icon,.bottom [data-play-mode]:active [data-christmas-icon]{transform:none}.bottom [data-play-mode]:active{filter:brightness(1.18)}}
+/* Override the old ID-based daily tint so all three modes share one selected state. */
+:root[data-skin=christmas] .bottom #daily.mode-active{background:linear-gradient(140deg,#b72831,#720d1b);box-shadow:inset 0 0 0 1px #f3ce79,inset 0 3px 6px #ed77714d,0 3px 7px #00170eaa}
+:root[data-skin=classic] .bottom #daily.mode-active{background:linear-gradient(140deg,#367dc7,#073b88);box-shadow:inset 0 0 0 1px #f3ce79,inset 0 3px 6px #84bbf14d,0 3px 7px #001729aa}
+@media(hover:hover){.bottom [data-play-mode]:hover .play-mode-icon{transform:none;filter:brightness(1.12)}.bottom [data-play-mode]:active .play-mode-icon{transform:scale(.88)}}
+@media(prefers-reduced-motion:reduce){.bottom [data-play-mode]:active .play-mode-icon{transform:none}}
+/* Keep the button material opaque, including disabled controls over the pine art. */
+.bottom button:disabled{opacity:1;filter:none}
+.bottom button:disabled>span,.bottom button:disabled>img,.bottom button:disabled>svg{opacity:.57}
+:root[data-layout=wide][data-skin=christmas] .bottom .foot-side button{background:linear-gradient(140deg,#660c18,#37050d);box-shadow:inset 0 0 0 2px #633b1a,inset 0 3px 5px #b64c4d33,0 2px 4px #00160d88}
+:root[data-skin=christmas] .bottom [data-play-mode].mode-active,:root[data-skin=christmas] .bottom #daily.mode-active{background:linear-gradient(140deg,#8a1725,#4d0915);box-shadow:inset 0 0 0 1px #ffe096,inset 0 3px 6px #c9595e33,0 3px 7px #00170eaa}
+:root[data-layout=wide][data-skin=christmas] .bottom .foot-side [data-play-mode].mode-active{background:linear-gradient(140deg,#8a1725,#4d0915);border-color:#ffe49a}
+
+#mode-motion-layer{position:absolute;inset:0;pointer-events:none;z-index:10;overflow:visible}
+#mode-motion-layer .mode-motion-icon{position:absolute;display:block;margin:0;transition:none;transform-origin:center;pointer-events:none}
